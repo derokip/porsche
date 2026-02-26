@@ -211,6 +211,7 @@ img {
         top: 0;
         left: 0;
         position: relative;
+        z-index: 1000;
         width: 100px;
         margin-top: 150px;
         margin-right: 0;
@@ -242,4 +243,5 @@ img {
     .cta-btn {
         height: auto;
     }
+
 }
